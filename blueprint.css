@@ -1,0 +1,98 @@
+@font-face {
+  font-family: "Blueprint Display";
+  src: local("Archivo Black");
+  font-weight: 900;
+}
+:root {
+  --paper: #f4f7ff;
+  --ink: #101e40;
+  --muted: #405272;
+  --wine: #0041ca;
+  --line: #c8d6f3;
+  --serif: "Archivo", Arial, sans-serif;
+  --blueprint: #064df4;
+  --bright: #f4f8ff;
+}
+.site-header { background: var(--blueprint); color: white; border-color: #ffffff40; }
+.mark { color: white; border: 1px solid #ffffff80; background: transparent; font: 800 18px/1 var(--serif); }
+.nav .button { color: #00349f; background: white; }
+#cart-count { background: #e1eaff; color: #00349f; }
+.nav-links a:hover, .blueprint .text-link:hover, .contact .text-link:hover { color: #c7dcff; }
+h2, h3 { font-weight: 800; line-height: 1.04; }
+h2 { font-size: clamp(2.55rem, 6.2vw, 5.25rem); }
+h3 { font-size: clamp(1.25rem, 2.1vw, 1.8rem); }
+.button:hover { background: #00339e; }
+.blueprint {
+  background: var(--blueprint);
+  color: white;
+  overflow: hidden;
+}
+.blueprint-inner {
+  container-type: inline-size;
+  padding-top: 1.15rem;
+}
+.blueprint-meta, .valve-figure figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+  font-size: .73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.blueprint-meta { border-bottom: 1px solid #ffffff55; padding-bottom: .7rem; }
+.blueprint h1 {
+  font-family: "Blueprint Display", "Archivo", Arial, sans-serif;
+  font-size: clamp(3rem, 16.1cqw, 12.15rem);
+  font-weight: 900;
+  line-height: .8;
+  letter-spacing: -.075em;
+  margin: .16em 0 .09em;
+  white-space: nowrap;
+}
+.blueprint h1 span {
+  display: block;
+  font: 700 clamp(.95rem, 3cqw, 2.2rem)/1.1 "Archivo", sans-serif;
+  letter-spacing: .23em;
+  margin-top: .45em;
+}
+.blueprint-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  align-items: end;
+  border-top: 1px solid #ffffff55;
+}
+.valve-figure {
+  min-width: 0;
+  position: relative;
+  border-inline: 1px solid #ffffff40;
+  background-image: linear-gradient(#ffffff17 1px, transparent 1px), linear-gradient(90deg, #ffffff17 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+.valve-figure canvas { display: block; width: 100%; height: auto; aspect-ratio: 760 / 490; }
+.valve-figure figcaption { border-top: 1px solid #ffffff55; padding: .65rem .85rem; }
+.blueprint-copy { padding: 1.4rem 0 2rem clamp(1.15rem, 4vw, 3.5rem); }
+.blueprint-copy p { font-size: clamp(1.02rem, 1.65vw, 1.3rem); max-width: 31ch; color: #f0f5ff; margin: 0 0 1.25rem; }
+.light { background: white; color: #00369e; }
+.light:hover { background: #dde9ff; }
+.facts-strip, .about { background: #e6eeff; }
+.strip-grid strong { font: 800 clamp(1.1rem, 3.1vw, 2.1rem)/1.2 var(--serif); }
+.about dl div { border-color: #b9c9ea; }
+.product { background: #fff; }
+.product-image { background: radial-gradient(ellipse at center, #f9fcff, #e0ebff); }
+.product-image .crop { mix-blend-mode: multiply; }
+.add:hover, .text-link:hover { color: #002977; }
+.contact { background: #082976; }
+.contact .eyebrow, .contact p { color: #d9e6ff; }
+.contact address { border-color: #7494db; }
+.dialog-head h2 { font-size: clamp(2rem, 6vw, 3.2rem); }
+@media (max-width: 720px) {
+  .blueprint-grid { grid-template-columns: 1fr; }
+  .blueprint-copy { padding: 1.25rem 0 1.65rem; }
+  .blueprint-meta, .valve-figure figcaption { font-size: .62rem; }
+  .blueprint h1 { font-size: 17cqw; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .valve-figure canvas { animation: drawing-in .55s ease-out both; }
+  @keyframes drawing-in { from { opacity: .35; } }
+}
