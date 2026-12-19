@@ -1,0 +1,85 @@
+/* The controls use a visible capsule shape even over the blueprint grid. */
+.button, .add, .icon-button {
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 100vmax;
+  min-height: 48px;
+  touch-action: manipulation;
+  background-clip: padding-box;
+}
+.button:focus-visible, .add:focus-visible, .icon-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.add { padding-right: .35rem; gap: .4rem; }
+.add b, #cart-count, #dock-count {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  min-width: 1.85rem;
+  min-height: 1.85rem;
+  padding-inline: .3rem;
+  border-radius: 50rem;
+}
+.icon-button { width: 46px; min-height: 46px; }
+.quote-dock { display: none; }
+
+@media (max-width: 620px) {
+  body {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+  .site-header .nav-actions, .site-header .compact { display: none; }
+  .site-header .nav { padding-top: .42rem; }
+  .site-header .brand { font-size: .88rem; }
+  .site-header .mark { width: 36px; height: 36px; border-radius: 50%; }
+  .nav-links a { font-size: clamp(.78rem, 3.45vw, .94rem); }
+  .blueprint h1 { font-size: 16.2cqw; }
+  .blueprint-meta { align-items: flex-start; }
+  .blueprint-copy .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem .85rem;
+  }
+  .blueprint-copy .actions .text-link { margin: 0; }
+  .valve-figure figcaption { padding-inline: .65rem; }
+  .section { padding-block: clamp(3rem, 12vw, 4.8rem); }
+  h2 { font-size: clamp(2.2rem, 10.7vw, 3.7rem); }
+  .product {
+    grid-template-columns: minmax(78px, 33%) minmax(0, 1fr);
+    border-radius: 20px;
+  }
+  .product-copy h3 { font-size: clamp(1.05rem, 4.9vw, 1.45rem); }
+  .product-copy p { font-size: .9rem; line-height: 1.45; }
+  .product .add { min-height: 44px; width: 100%; font-size: .86rem; }
+  .quote-dock {
+    display: block;
+    position: fixed;
+    z-index: 4;
+    inset: auto 0 0;
+    padding: .55rem max(1rem, env(safe-area-inset-right)) max(.65rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+    background: #f4f7fff5;
+    border-top: 1px solid #c8d6f3;
+  }
+  .dock-quote {
+    display: flex;
+    justify-content: space-between;
+    width: min(100%, 28rem);
+    min-height: 52px;
+    margin-inline: auto;
+    padding: .3rem .65rem .3rem 1.25rem;
+    color: #fff;
+    background: #064df4;
+    box-shadow: 0 3px 12px #12357436;
+  }
+  #dock-count { background: #fff; color: #00349f; }
+  .dialog-inner { padding-left: max(1rem, env(safe-area-inset-left)); padding-right: max(1rem, env(safe-area-inset-right)); }
+  #send-order { min-height: 52px; }
+}
+
+@media (max-width: 340px) {
+  .wrap { width: calc(100% - 1.25rem); }
+  .product .add { padding-left: .65rem; }
+  .blueprint-copy .actions > .button { width: 100%; }
+}

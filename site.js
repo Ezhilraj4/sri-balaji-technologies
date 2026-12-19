@@ -19,7 +19,9 @@ let lastBody;
 let requestId;
 
 function updateCount() {
-  count.textContent = [...cart.values()].reduce((sum, amount) => sum + amount, 0);
+  const total = [...cart.values()].reduce((sum, amount) => sum + amount, 0);
+  count.textContent = total;
+  document.querySelector("#dock-count").textContent = total;
   send.disabled = pending || cart.size === 0;
 }
 
