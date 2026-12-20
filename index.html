@@ -3,85 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#201923">
+  <meta name="theme-color" content="#10110f">
   <title>Sri Balaji Technologies | Brass Valves &amp; Machined Components</title>
   <meta name="description" content="Sri Balaji Technologies manufactures and supplies brass forged valves, fittings and VMC machined components in Coimbatore. Browse the catalogue and request a quote.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/blueprint.css">
-  <script src="/site.js?v=2" defer></script>
+  <script src="/site.js?v=3" defer></script>
   <script src="/valve.js" defer></script>
   <link rel="stylesheet" href="/portfolio.css">
   <script src="/motion.js" defer></script>
-  <link rel="stylesheet" href="/mobile-controls.css">
   <link rel="stylesheet" href="/product-3d.css">
-  <link rel="stylesheet" href="/showcase.css">
-  <link rel="stylesheet" href="/editorial.css">
-  <script type="module" src="/viewer-3d.js"></script>
+  <link rel="stylesheet" href="/foundry.css">
+  <script type="module" src="/studio.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main navigation">
-      <a class="brand" href="#top"><span class="mark" aria-hidden="true">SB</span><span>Sri Balaji<br>Technologies</span></a>
-      <div class="nav-links"><a href="#products">Products</a><a href="#about">About</a><a href="#gallery">Workshop</a><a href="#contact">Contact</a></div>
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Sri Balaji<br>Technologies</span></a>
+      <div class="nav-links"><a href="#products">Products</a><a href="#parts-viewer">3D studio</a><a href="#about">About</a><a href="#gallery">Workshop</a><a href="#contact">Contact</a></div>
       <button class="button compact" type="button" data-open-quote>Quote <span id="cart-count" aria-label="Selected units">0</span></button>
     </nav>
   </header>
   <main id="main">
-    <section class="showcase editorial-hero" id="top" aria-labelledby="hero-heading">
-      <div class="wrap showcase-inner">
-        <div class="showcase-copy">
-          <p class="eyebrow">Sri Balaji Technologies · Company portfolio</p>
-          <h1 id="hero-heading">Brass valves<br>and fittings.</h1>
-          <p class="showcase-intro">Forged valves, pipe fittings and machined components from Coimbatore since 2011.</p>
-          <div class="actions"><a class="button" href="#products">Explore products <span aria-hidden="true">↗</span></a><a class="text-link" href="#parts-viewer">View in 3D <span aria-hidden="true">↓</span></a></div>
+    <section class="launch" id="top" aria-labelledby="hero-heading">
+      <div class="wrap launch-inner">
+        <div class="headline">
+          <p class="eyebrow">Coimbatore, India &nbsp; / &nbsp; Est. 2011</p>
+          <h1 id="hero-heading">Precision<br><em>in brass.</em></h1>
+          <p class="intro">Forged valves, pipe fittings and machined components from Sri Balaji Technologies.</p>
+          <div class="actions"><a class="button" href="#products">Explore products <span aria-hidden="true">↗</span></a><a class="text-link" href="#parts-viewer">3D studio ↓</a></div>
         </div>
-        <figure class="valve-figure hero-model">
+        <figure class="hero-model">
           <div class="assembly-stage model-stage" id="assembly-stage">
-            <canvas id="valve-drawing" width="760" height="490" role="img" aria-label="Wireframe illustration of a valve with a handwheel">Wireframe illustration of a valve with a handwheel</canvas>
+            <div class="orbit" aria-hidden="true"></div>
+            <canvas id="valve-drawing" width="760" height="490" role="img" aria-label="Handwheel valve illustration"></canvas>
           </div>
           <figcaption class="model-caption">
-            <span>Handwheel valve <span class="model-gesture">· Drag to rotate</span></span>
-            <button class="view-reset" type="button" data-reset-view aria-label="Reset handwheel valve view">Reset view <span aria-hidden="true">↺</span></button>
+            <span class="model-gesture">↔ Drag to rotate</span>
+            <button type="button" class="view-reset" id="explode" aria-pressed="false">Explode view</button>
+            <button type="button" class="view-reset" data-reset-view aria-label="Reset valve view">↺</button>
           </figcaption>
         </figure>
       </div>
     </section>
-    <nav class="section-index" aria-label="Explore the portfolio">
-      <div class="wrap section-index-inner">
-        <span class="section-index-title">Explore the portfolio</span>
-        <ul>
-          <li><a href="#products">Catalogue</a></li>
-          <li><a href="#parts-viewer">3D viewer</a></li>
-          <li><a href="#capabilities">Manufacturing</a></li>
-          <li><a href="#gallery">Workshop</a></li>
-          <li><a href="#quote-guide">Ordering</a></li>
-        </ul>
-      </div>
-    </nav>
     <div class="facts-strip"><div class="wrap strip-grid">
-      <div><strong>2011</strong><span>Established</span></div><div><strong>11–25</strong><span>Listed team size</span></div><div><strong>Coimbatore</strong><span>Tamil Nadu, India</span></div><div><strong>Brass</strong><span>Valves and fittings</span></div>
+      <div><strong>2011</strong><span>Established</span></div><div><strong>11–25</strong><span>Team members</span></div><div><strong>Coimbatore</strong><span>Tamil Nadu, India</span></div><div><strong>Brass</strong><span>Valves and fittings</span></div>
     </div></div>
     <section class="section wrap" id="products" aria-labelledby="products-heading">
       <div class="section-head"><div><p class="eyebrow">PRODUCT CATALOGUE</p><h2 id="products-heading">Valves &amp; fittings</h2></div><p>Select products and quantities to request pricing and availability from our team.</p></div>
       <div class="product-grid">
         <article class="product">
-          <div class="product-image"><div class="crop" style="--ratio:135/195;--img-width:509.6296296296297%;--left:-57.77777777777777%;--top:-201.02564102564102%"><img src="/assets/ball-valve.jpg" alt="Brass ball valves" loading="lazy" decoding="async"></div></div>
+          <a class="product-image" href="#parts-viewer" data-inspect="ball"><div class="crop" style="--ratio:135/195;--img-width:509.6296296296297%;--left:-57.77777777777777%;--top:-201.02564102564102%"><img src="/assets/ball-valve.jpg" alt="Brass ball valves" loading="lazy" decoding="async"></div><span>View 3D ↗</span></a>
           <div class="product-copy"><h3>Brass ball valves</h3><p>Forged brass valves with lever handles.</p><button class="add" type="button" data-product="ball" aria-label="Add Brass ball valves to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
         </article>
         <article class="product">
-          <div class="product-image"><div class="crop" style="--ratio:174/207;--img-width:395.4022988505747%;--left:-33.90804597701149%;--top:-459.42028985507244%"><img src="/assets/valves.jpg" alt="Non return valves" loading="lazy" decoding="async"></div></div>
+          <a class="product-image" href="#parts-viewer" data-inspect="check"><div class="crop" style="--ratio:174/207;--img-width:395.4022988505747%;--left:-33.90804597701149%;--top:-459.42028985507244%"><img src="/assets/valves.jpg" alt="Non return valves" loading="lazy" decoding="async"></div><span>View 3D ↗</span></a>
           <div class="product-copy"><h3>Non return valves</h3><p>Brass check and non return valve options.</p><button class="add" type="button" data-product="check" aria-label="Add Non return valves to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
         </article>
         <article class="product">
-          <div class="product-image"><div class="crop" style="--ratio:176/199;--img-width:390.90909090909093%;--left:-36.93181818181818%;--top:-220.1005025125628%"><img src="/assets/cocks.jpg" alt="Brass cocks" loading="lazy" decoding="async"></div></div>
+          <a class="product-image" href="#parts-viewer" data-inspect="cock"><div class="crop" style="--ratio:176/199;--img-width:390.90909090909093%;--left:-36.93181818181818%;--top:-220.1005025125628%"><img src="/assets/cocks.jpg" alt="Brass cocks" loading="lazy" decoding="async"></div><span>View 3D ↗</span></a>
           <div class="product-copy"><h3>Brass cocks</h3><p>Bib cocks, ferrule cocks and angle cocks.</p><button class="add" type="button" data-product="cock" aria-label="Add Brass cocks to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
         </article>
         <article class="product">
-          <div class="product-image"><div class="crop" style="--ratio:223/196;--img-width:308.52017937219733%;--left:-139.01345291479822%;--top:-281.1224489795918%"><img src="/assets/nipple.jpg" alt="Extension nipples" loading="lazy" decoding="async"></div></div>
+          <a class="product-image" href="#parts-viewer" data-inspect="nipple"><div class="crop" style="--ratio:223/196;--img-width:308.52017937219733%;--left:-139.01345291479822%;--top:-281.1224489795918%"><img src="/assets/nipple.jpg" alt="Extension nipples" loading="lazy" decoding="async"></div><span>View 3D ↗</span></a>
           <div class="product-copy"><h3>Extension nipples</h3><p>Brass and plated pipe fitting options.</p><button class="add" type="button" data-product="nipple" aria-label="Add Extension nipples to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
         </article>
         <article class="product">
@@ -90,14 +77,14 @@
         </article>
         <article class="product">
           <div class="product-image"><div class="crop" style="--ratio:225/201;--img-width:305.77777777777777%;--left:-137.33333333333334%;--top:-217.91044776119404%"><img src="/assets/cocks.jpg" alt="Brass ferrule cock" loading="lazy" decoding="async"></div></div>
-          <div class="product-copy"><h3>Brass ferrule cock</h3><p>Compact brass fitting from the product catalogue.</p><button class="add" type="button" data-product="ferrule" aria-label="Add Brass ferrule cock to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
+          <div class="product-copy"><h3>Brass ferrule cock</h3><p>Compact brass fitting for a ferrule connection.</p><button class="add" type="button" data-product="ferrule" aria-label="Add Brass ferrule cock to quote"><span>Add to quote</span><b aria-hidden="true">+</b></button></div>
         </article>
       </div>
       <div class="catalogue-actions"><button class="button" type="button" data-open-quote>Review quote request <span aria-hidden="true">↗</span></button><p id="cart-message" role="status"></p></div>
     </section>
     <section class="section model-lab" id="parts-viewer" aria-labelledby="parts-heading">
       <div class="wrap">
-        <div class="section-head"><div><p class="eyebrow">INTERACTIVE PRODUCT VIEWER</p><h2 id="parts-heading">A closer look.</h2></div><p>Explore four fitting types from different angles. These models illustrate product shapes. Ask us for exact sizes and specifications.</p></div>
+        <div class="section-head"><div><p class="eyebrow">3D PRODUCT STUDIO</p><h2 id="parts-heading">Inside the range.</h2></div><p>Rotate each illustration to inspect the connections, handle and body. Contact us for exact dimensions.</p></div>
         <div class="model-lab-grid">
           <figure class="product-viewer">
             <div class="parts-stage model-stage" id="parts-stage">
@@ -122,7 +109,7 @@
       </div>
     </section>
     <section class="section wrap" id="range-guide" aria-labelledby="guide-heading">
-      <div class="section-head scroll-in"><div><p class="eyebrow">PRODUCT GUIDE</p><h2 id="guide-heading">Start with the function.</h2></div><p>Use this guide to find a product category, then confirm the model and specifications with the team.</p></div>
+      <div class="section-head scroll-in"><div><p class="eyebrow">PRODUCT GUIDE</p><h2 id="guide-heading">Find the right fitting.</h2></div><p>Use this guide to find a product category, then confirm the model and specifications with the team.</p></div>
       <div class="guide-grid">
         <article class="guide-card scroll-in"><h3>Shut off flow</h3><p>Start with the brass ball valve range if you need a manually operated shutoff valve.</p></article>
         <article class="guide-card scroll-in"><h3>Prevent reverse flow</h3><p>Look at the brass non return valve range. The catalogue includes a one inch option.</p></article>
@@ -143,9 +130,9 @@
       <div class="wrap">
         <div class="section-head scroll-in"><div><p class="eyebrow">MANUFACTURING CAPABILITIES</p><h2 id="capabilities-heading">From valve to component.</h2></div><p>Explore the brass products, machining work and spares listed by Sri Balaji Technologies.</p></div>
         <div class="capability-list">
-          <article class="capability scroll-in"><div><h3>Brass forged valves</h3><p>The range includes lever operated ball valves, nickel plated brass ball valves, and brass check and non return valves. Ask for the size, end connection and finish you need.</p></div><a class="text-link" href="#products">View the catalogue ↗</a></article>
-          <article class="capability scroll-in"><div><h3>Cocks and fittings</h3><p>The listing includes bib cocks, ferrule cocks, angle cocks and extension nipples. For a fitting request, include the connection type, finish and quantity.</p></div><a class="text-link" href="#range-guide">Compare product types ↗</a></article>
-          <article class="capability scroll-in"><div><h3>VMC machining and valve spares</h3><p>VMC machined components and valve spares are also listed. If you need a replacement part or machined component, share its dimensions, material and any part number when you contact the team.</p></div><a class="text-link" href="#contact">Discuss a component ↗</a></article>
+          <article class="capability scroll-in"><div><h3>Brass forged valves</h3><p>We supply lever operated ball valves, nickel plated brass ball valves, and brass check and non return valves. Ask for the size, end connection and finish you need.</p></div><a class="text-link" href="#products">View the catalogue ↗</a></article>
+          <article class="capability scroll-in"><div><h3>Cocks and fittings</h3><p>We supply bib cocks, ferrule cocks, angle cocks and extension nipples. For a fitting request, include the connection type, finish and quantity.</p></div><a class="text-link" href="#range-guide">Compare product types ↗</a></article>
+          <article class="capability scroll-in"><div><h3>VMC machining and valve spares</h3><p>We also offer VMC machined components and valve spares. If you need a replacement part or machined component, share its dimensions, material and any part number when you contact the team.</p></div><a class="text-link" href="#contact">Discuss a component ↗</a></article>
         </div>
       </div>
     </section>
@@ -160,7 +147,7 @@
     </section>
     <section class="section quote-guide" id="quote-guide" aria-labelledby="quote-guide-heading">
       <div class="wrap quote-guide-grid">
-        <div class="scroll-in"><p class="eyebrow">ORDERING</p><h2 id="quote-guide-heading">Before you request a quote.</h2><p>Have your product names, quantities and any required sizes or finishes ready. For custom work or spares, contact the team with your specifications.</p><button class="button" type="button" data-open-quote>Review your quote <span aria-hidden="true">↗</span></button></div>
+        <div class="scroll-in"><p class="eyebrow">ORDERING</p><h2 id="quote-guide-heading">Ordering FAQs.</h2><p>Have your product names, quantities and any required sizes or finishes ready. For custom work or spares, contact the team with your specifications.</p><button class="button" type="button" data-open-quote>Review your quote <span aria-hidden="true">↗</span></button></div>
         <div class="faq scroll-in">
           <details><summary>Can I request more than one product?</summary><p>Yes. Add each product to your quote, then enter the quantity for each line before sending.</p></details>
           <details><summary>Where can I check prices and availability?</summary><p>Send a quote request with the products and quantities you need. The team will confirm pricing and availability using the contact details you provide.</p></details>
