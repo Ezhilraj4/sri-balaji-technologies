@@ -1,0 +1,93 @@
+
+/* A charcoal palette keeps the product photography and brass model in focus. */
+:root {
+  color-scheme: dark;
+  --paper: #15181d;
+  --ink: #e9ecf1;
+  --muted: #b2bac8;
+  --wine: #b8ceff;
+  --line: #3b4350;
+  --warm-accent: #f0c686;
+  --panel: #20252c;
+  --button-fill: #f0c686;
+  --button-ink: #25190d;
+}
+.site-header { background: #171b22; color: var(--ink); border-color: #555e6a4f; }
+.site-header .mark { color: #f1c78b; background: #312719; border-color: #6b5438; }
+.nav-links a { color: #d7dce5; }
+.nav-links a:hover, .text-link:hover { color: #d9e5ff; }
+.nav .button { background: #272e39; color: #edf1fa; border-color: #49556a; }
+.nav .button:hover { background: #343e4d; color: #fff; }
+#cart-count, #dock-count { color: #ffdda4; background: #4b3721; }
+.showcase {
+  background:
+    radial-gradient(ellipse at 50% 85%, #463621 0%, transparent 61%),
+    linear-gradient(180deg, #1a1e26 0%, #14171c 68%, #1b1a18 100%);
+}
+.showcase-copy .eyebrow, .section-head .eyebrow, .about .eyebrow, .quote-guide .eyebrow, .capabilities .eyebrow {
+  color: var(--warm-accent);
+}
+.showcase-intro { color: #c2c7d1; }
+.showcase .hero-model { border-color: #4c535d; }
+.showcase .hero-model.webgl-ready {
+  background:
+    radial-gradient(ellipse at 50% 86%, #0b0d1252 0%, transparent 42%),
+    radial-gradient(ellipse at 44% 27%, #575446 0%, transparent 63%),
+    linear-gradient(138deg, #35342b, #212b42 90%);
+  box-shadow: 0 12px 34px #06070a75, inset 0 1px 0 #c0c8d92c;
+}
+.showcase .webgl-ready .model-caption {
+  color: #d9dfeb;
+  border-color: #a4abc24d;
+  background: #181d2780;
+}
+.showcase .view-reset { color: #e8edf8; background: #2b3343; border-color: #657084; }
+.showcase .view-reset:hover { background: #3b465c; }
+.text-link { color: #b8ceff; }
+.button, .dock-quote {
+  color: var(--button-ink);
+  background: var(--button-fill);
+  border-color: #ffe0a694;
+}
+.button:hover { background: #ffd89e; color: #261a0e; }
+.facts-strip { background: #1d222a; }
+.strip-grid div { border-color: var(--line); }
+.strip-grid strong { color: #eed7b4; }
+.product { background: var(--panel); border-color: #3b4350; }
+.product-image {
+  background: radial-gradient(ellipse at 43% 27%, #595348, #34363c 78%);
+}
+.product-image .crop { mix-blend-mode: normal; border-radius: 12px; }
+.add { background: #2a3343; border-color: #51637f; color: #dae6ff; }
+.add:hover { color: #eef4ff; background: #39475c; }
+.add b { background: #3b4b64; }
+.model-lab { background: radial-gradient(ellipse at 38% 0%, #263858 0%, transparent 61%), #141923; }
+.model-lab .eyebrow { color: #b8ceff; }
+.model-options button[aria-pressed="true"] { background: #b8ceff; color: #142544; }
+.model-catalogue { background: #303e56; border-color: #6078a3; color: #e4edff; }
+.model-catalogue:hover { background: #415372; color: #fff; }
+.about, .capabilities, .quote-guide { background: #1b2028; }
+.about dl div, .capability-list, .capability { border-color: #414a58; }
+.capability .text-link { color: #b8ceff; }
+.capability .text-link:hover { color: #e0e9ff; }
+.guide-card, .faq details { background: #242a33; border-color: #404957; }
+.contact { background: #101622; }
+.contact .button.light { color: #25190d; background: #f0c686; }
+.contact .button.light:hover { color: #25190d; background: #ffd89e; }
+#quote { background: #20252e; border-color: #4c586a; box-shadow: 0 20px 62px #080b13a8; }
+dialog::backdrop { background: #080c17b3; }
+.icon-button { background: #2c3544; border-color: #54637a; color: #e7eeff; }
+input, textarea { background: #161b23; color: var(--ink); border-color: #6d7889; }
+input::placeholder, textarea::placeholder { color: #aab4c4; opacity: 1; }
+.quote-dock { background: #1a202b; border-top-color: #3e4859; }
+:focus-visible { outline-color: #c5d7ff; }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .site-header { background: #171b22e8; }
+  .quote-dock { background: #1a202be8; }
+}
+@media (max-width: 620px) {
+  .nav-links a:active { background: #303b4e; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .site-header, .quote-dock { background: #1a202a; }
+}
