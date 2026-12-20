@@ -178,3 +178,74 @@ input, textarea, .icon-button { background: #121310; color: var(--ink); border: 
 @media (max-width: 660px) {
   .product-image span { right: 50%; transform: translateX(50%); white-space: nowrap; }
 }
+/* Product focused desktop and mobile finish */
+.launch { background: radial-gradient(ellipse at 73% 42%, #632d1c 0%, #211611 33%, #111210 68%); }
+.launch-inner { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); column-gap: clamp(1rem, 3vw, 3.5rem); }
+.hero-model { background: none !important; border: 0; box-shadow: none; }
+.hero-model::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 8% 3% 13%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #ef682735, #b2461512 48%, transparent 72%);
+  filter: blur(12px);
+}
+.hero-model .orbit { z-index: 0; opacity: .65; }
+.hero-model .assembly-stage { position: relative; z-index: 1; }
+#valve-drawing { position: relative; z-index: 1; }
+.hero-model .model-caption { position: relative; z-index: 2; }
+.product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.product { border-radius: 22px; background: linear-gradient(155deg, #24251f, #181a17); }
+.product-image { min-height: 205px; overflow: hidden; background: radial-gradient(ellipse at 42% 34%, #f8f5ec, #cdc8bb); }
+.product-image .crop { width: min(48%, 142px); transition: transform .36s cubic-bezier(.2,.7,.2,1); }
+.product-image:hover .crop { transform: scale(1.07); }
+.product-copy { padding: 1.15rem 1.25rem 1.3rem; }
+.product-copy h3 { min-height: 2.3em; }
+.product-copy p { min-height: 3.2em; }
+.product-image span { bottom: .72rem; right: .72rem; background: #111210e8; }
+.product-copy .add { margin-top: .3rem; }
+.add[aria-pressed="true"] { background: #53321f; border-color: #ef7b44; }
+.section-index { background: #191a17; border-color: #ffffff1a; }
+.section-index a:hover { background: #343029; }
+.about-grid { gap: clamp(2rem, 8vw, 7rem); }
+.gallery-grid figure { overflow: hidden; border-radius: 18px; background: #22231f; padding-bottom: .55rem; }
+.gallery-grid .crop { transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.gallery-grid figure:hover .crop { transform: scale(1.035); }
+.gallery-grid figcaption { padding-inline: .8rem; }
+.contact-grid { align-items: center; }
+.contact address { border-radius: 20px; padding: clamp(1.2rem, 3vw, 2.5rem); background: #ff7949; }
+.contact address, .contact address a, .contact address p, .contact address strong { color: #20110c; }
+.contact address a { font-weight: 600; }
+.quote-guide-grid { gap: clamp(2rem, 7vw, 6rem); }
+.faq details { transition: background .2s ease; }
+.faq details[open] { background: #25211f; }
+.quote-dock { background: #111210ed; }
+.footer { width: min(1320px, 90%); color: #c9c8c0; }
+#explode { min-width: 6.6rem; }
+@media (max-width: 860px) {
+  .launch-inner { grid-template-columns: minmax(0,1fr); gap: .25rem; }
+  .hero-model { width: min(100%, 650px); }
+  .hero-model .assembly-stage { aspect-ratio: 1.32; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-image { min-height: 180px; }
+}
+@media (max-width: 660px) {
+  .nav-links { overflow-x: auto; justify-content: flex-start; gap: .15rem; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { flex: 0 0 auto; padding-inline: .55rem; }
+  .launch-inner { gap: 0; padding-top: 1.5rem; }
+  .headline { padding-inline: .1rem; }
+  .headline h1 { font-size: clamp(4rem, 17.3vw, 6.1rem); }
+  .hero-model { width: 100%; }
+  .hero-model .assembly-stage { aspect-ratio: 1.22; }
+  .hero-model .model-caption { min-height: 48px; margin-top: .1rem; }
+  .product-grid { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .product { grid-template-columns: 35% minmax(0,1fr); border-radius: 18px; }
+  .product-image { min-height: 154px; }
+  .product-copy { padding: .9rem; }
+  .product-copy h3 { min-height: 0; }
+  .product-copy p { min-height: 0; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .contact address { padding: 1rem; }
+}
