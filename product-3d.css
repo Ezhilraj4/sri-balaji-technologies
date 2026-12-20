@@ -1,0 +1,129 @@
+.hero-model, .product-viewer { overflow: hidden; }
+.hero-model {
+  background-color: #0751ed;
+  background-image: linear-gradient(#ffffff24 1px, transparent 1px), linear-gradient(90deg, #ffffff24 1px, transparent 1px),
+    radial-gradient(ellipse at 40% 26%, #3587ff 0%, #1059f7 54%, #0433b1 100%);
+  background-size: 36px 36px, 36px 36px, 100% 100%;
+}
+.model-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  touch-action: pan-y;
+  isolation: isolate;
+}
+.assembly-stage { aspect-ratio: 760 / 490; }
+.parts-stage { aspect-ratio: 1.55; }
+.model-stage canvas:not(#valve-drawing) {
+  position: absolute;
+  display: none;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.model-stage:focus-visible { outline: 2px solid #c4ddff; outline-offset: -5px; }
+.webgl-ready .model-stage { cursor: grab; }
+.webgl-ready .model-stage.is-dragging { cursor: grabbing; }
+.webgl-ready .model-stage canvas:not(#valve-drawing) { display: block; }
+.webgl-ready #valve-drawing, .webgl-ready .part-fallback { visibility: hidden; }
+.valve-figure .model-caption, .model-caption {
+  display: flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem .75rem;
+  border-top: 1px solid #ffffff4d;
+  padding: .28rem .75rem .28rem .95rem;
+  color: #e4efff;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .055em;
+}
+.model-gesture, .view-reset { display: none; }
+.webgl-ready .model-gesture { display: inline; }
+.view-reset {
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  padding: .4rem .85rem;
+  appearance: none;
+  background: #102e737a;
+  color: white;
+  border: 1px solid #ffffff6b;
+  border-radius: 999px;
+  font: 600 .78rem/1 "DM Sans", sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.webgl-ready .view-reset { display: inline-flex; }
+.view-reset:hover { background: #133a91; }
+.model-lab {
+  background: #081b42;
+  color: #fff;
+}
+.model-lab .eyebrow { color: #8cb6ff; }
+.model-lab .section-head > p, .model-info p { color: #ceddf5; }
+.model-lab-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(.95rem, 2vw, 1.55rem);
+}
+.product-viewer {
+  border: 1px solid #4465a1;
+  border-radius: 22px;
+  background: radial-gradient(ellipse at 50% 44%, #244887 0%, #112852 48%, #071632 100%);
+}
+.part-fallback { width: min(23%, 10rem); border-radius: 12px; }
+.model-info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border: 1px solid #4465a1;
+  border-radius: 22px;
+  padding: clamp(1rem, 3.7vw, 2.65rem);
+  background: #102550;
+}
+.model-options { display: flex; flex-wrap: wrap; gap: .4rem; }
+.model-options button {
+  min-height: 44px;
+  padding: .4rem .9rem;
+  border: 1px solid #7197d9;
+  border-radius: 999px;
+  background: transparent;
+  color: #eef5ff;
+  font-size: .86rem;
+}
+.model-options button[aria-pressed="true"] { background: #eef5ff; color: #082976; border-color: #eef5ff; }
+.model-options button:disabled { cursor: default; opacity: .68; }
+.model-options button:not(:disabled):hover, .model-options button:focus-visible {
+  border-color: #fff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.model-details { margin-block: 1.35rem; }
+.model-details p { margin: .6rem 0 0; }
+.model-catalogue { background: #e7efff; color: #082976; }
+.model-catalogue:hover { background: #fff; }
+@media (max-width: 820px) {
+  .model-lab-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .assembly-stage { aspect-ratio: 1.4; }
+  .parts-stage { aspect-ratio: 1.24; }
+  .model-info { display: contents; }
+  .model-options {
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .model-details { margin: 0; padding: .4rem .15rem 0; }
+  .model-catalogue { width: 100%; }
+  .valve-figure .model-caption, .model-caption { min-height: 47px; padding-left: .65rem; font-size: .65rem; letter-spacing: .02em; }
+  .valve-figure .model-caption { text-transform: none; }
+  .model-options button { padding-inline: .78rem; }
+}

@@ -16,6 +16,8 @@
   <link rel="stylesheet" href="/portfolio.css">
   <script src="/motion.js" defer></script>
   <link rel="stylesheet" href="/mobile-controls.css">
+  <link rel="stylesheet" href="/product-3d.css">
+  <script type="module" src="/viewer-3d.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -32,13 +34,18 @@
         <div class="blueprint-meta"><span>Brass valves &amp; machined components</span><span>Coimbatore, India</span></div>
         <h1 id="hero-heading">SRI BALAJI <span>TECHNOLOGIES</span></h1>
         <div class="blueprint-grid">
-          <figure class="valve-figure">
-            <canvas id="valve-drawing" width="760" height="490" role="img" aria-label="Wireframe illustration of a valve with a handwheel">Wireframe illustration of a valve with a handwheel</canvas>
-            <figcaption><span>Valve assembly illustration</span><span>Fig. 01</span></figcaption>
+          <figure class="valve-figure hero-model">
+            <div class="assembly-stage model-stage" id="assembly-stage">
+              <canvas id="valve-drawing" width="760" height="490" role="img" aria-label="Wireframe illustration of a valve with a handwheel">Wireframe illustration of a valve with a handwheel</canvas>
+            </div>
+            <figcaption class="model-caption">
+              <span>Handwheel valve <span class="model-gesture">· Drag to rotate</span></span>
+              <button class="view-reset" type="button" data-reset-view aria-label="Reset handwheel valve view">Reset view <span aria-hidden="true">↺</span></button>
+            </figcaption>
           </figure>
           <div class="blueprint-copy">
             <p>Brass forged valves, fittings and machined components. Manufactured and supplied from Coimbatore since 2011.</p>
-            <div class="actions"><a class="button light" href="#products">Explore products <span aria-hidden="true">↗</span></a><a class="text-link" href="#about">Company profile</a></div>
+            <div class="actions"><a class="button light" href="#products">Explore products <span aria-hidden="true">↗</span></a><a class="text-link" href="#parts-viewer">Explore in 3D <span aria-hidden="true">↓</span></a></div>
           </div>
         </div>
       </div>
@@ -75,6 +82,32 @@
         </article>
       </div>
       <div class="catalogue-actions"><button class="button" type="button" data-open-quote>Review quote request <span aria-hidden="true">↗</span></button><p id="cart-message" role="status"></p></div>
+    </section>
+    <section class="section model-lab" id="parts-viewer" aria-labelledby="parts-heading">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">INTERACTIVE PRODUCT VIEWER</p><h2 id="parts-heading">A closer look.</h2></div><p>Explore four fitting types from different angles. These models illustrate product shapes. Ask us for exact sizes and specifications.</p></div>
+        <div class="model-lab-grid">
+          <figure class="product-viewer">
+            <div class="parts-stage model-stage" id="parts-stage">
+              <div class="part-fallback crop" style="--ratio:135/195;--img-width:509.6296%;--left:-57.7778%;--top:-201.0256%"><img src="/assets/ball-valve.jpg" loading="lazy" decoding="async" alt="Brass ball valve from the catalogue"></div>
+            </div>
+            <figcaption class="model-caption"><span class="model-gesture">Drag to rotate</span><button class="view-reset" type="button" data-reset-view aria-label="Reset product model view">Reset view <span aria-hidden="true">↺</span></button></figcaption>
+          </figure>
+          <div class="model-info">
+            <div class="model-options" role="group" aria-label="Choose a product model">
+              <button type="button" data-view-model="ball" aria-pressed="true" disabled>Ball valve</button>
+              <button type="button" data-view-model="check" aria-pressed="false" disabled>Check valve</button>
+              <button type="button" data-view-model="cock" aria-pressed="false" disabled>Bib cock</button>
+              <button type="button" data-view-model="nipple" aria-pressed="false" disabled>Extension nipple</button>
+            </div>
+            <div class="model-details" aria-live="polite">
+              <h3 id="model-title">Brass ball valve</h3>
+              <p id="model-details">The lever turns the internal ball to open or shut off flow.</p>
+            </div>
+            <a class="button model-catalogue" href="#products">See catalogue photos <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
     </section>
     <section class="section wrap" id="range-guide" aria-labelledby="guide-heading">
       <div class="section-head scroll-in"><div><p class="eyebrow">PRODUCT GUIDE</p><h2 id="guide-heading">Start with the function.</h2></div><p>Use this guide to find a product category, then confirm the model and specifications with the team.</p></div>
